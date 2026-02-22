@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarmaSalud | Tu Farmacia de Confianza</title>
+    <meta name="description" content="Farmacia local con atención 24/7, medicamentos, cuidado personal y delivery rápido. Compra y consulta por WhatsApp.">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💊</text></svg>">
+    
+    <!-- Tipografía: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Iconos: FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Librería de Animaciones: AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Librería Carrusel: Swiper JS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+    
+    <!-- Estilos Personalizados -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- =========================
+         HEADER / NAVEGACIÓN
+    ========================== -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-briefcase-medical brand-icon"></i>
+                <span>Farma<strong>Salud</strong></span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#hero" class="nav-link active">Inicio</a></li>
+                    <li class="nav-item"><a href="#servicios" class="nav-link">Servicios</a></li>
+                    <li class="nav-item"><a href="#ventajas" class="nav-link">Nosotros</a></li>
+                    <li class="nav-item"><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-actions">
+                <a href="#contacto" class="btn btn-primary d-none-mobile">Pedir Medicinas</a>
+                <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- =========================
+             SECCIÓN HERO
+        ========================== -->
+        <section class="hero" id="hero">
+            <!-- Partículas decorativas de fondo (CSS) -->
+            <div class="hero-bg-shapes"></div>
+            
+            <div class="container hero-container">
+                <div class="hero-content" data-aos="fade-right" data-aos-duration="1000">
+                    <h1 class="hero-title">Tu salud y bienestar, <span class="text-gradient">nuestra máxima prioridad</span></h1>
+                    <p class="hero-subtitle">Encuentra todo lo que necesitas en medicamentos, cuidado personal y orientación farmacéutica. Rápidos, seguros y siempre cerca de ti.</p>
+                    
+                    <div class="hero-buttons">
+                        <a href="https://wa.me/1234567890" target="_blank" class="btn btn-primary btn-large has-icon">
+                            <i class="fa-brands fa-whatsapp"></i> Pedir por WhatsApp
+                        </a>
+                        <a href="#servicios" class="btn btn-outline btn-large">Ver Productos</a>
+                    </div>
+                </div>
+                
+                <div class="hero-image-wrapper" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="200">
+                    <!-- Imagen ilustrativa -->
+                    <img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Farmacéutica atendiendo" class="hero-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+             SERVICIOS / CATEGORÍAS
+        ========================== -->
+        <section class="services section" id="servicios">
+            <div class="container">
+                <div class="section-header text-center" data-aos="fade-up">
+                    <h2 class="section-title">Nuestras Categorías y <span>Servicios</span></h2>
+                    <p class="section-description">Explora nuestro amplio catálogo diseñado para cuidar de ti y de toda tu familia de manera integral.</p>
+                </div>
+                
+                <div class="grid services-grid">
+                    <!-- Servicio 1 -->
+                    <div class="card service-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card-icon" style="color: var(--primary); background: var(--primary-light);">
+                            <i class="fa-solid fa-pills"></i>
+                        </div>
+                        <h3 class="card-title">Medicamentos</h3>
+                        <p class="card-text">Gran variedad de medicamentos de patente y genéricos con stock siempre actualizado.</p>
+                        <a href="#" class="card-link">Explorar <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <!-- Servicio 2 -->
+                    <div class="card service-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="card-icon" style="color: var(--secondary); background: var(--secondary-light);">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+                        <h3 class="card-title">Cuidado Personal</h3>
+                        <p class="card-text">Productos dermatológicos, higiene diaria y cosmética de las mejores marcas.</p>
+                        <a href="#" class="card-link">Explorar <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <!-- Servicio 3 -->
+                    <div class="card service-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="card-icon" style="color: #F59E0B; background: #FEF3C7;">
+                            <i class="fa-solid fa-heart-pulse"></i>
+                        </div>
+                        <h3 class="card-title">Toma de Tensión</h3>
+                        <p class="card-text">Servicio profesional de control de presión arterial e índice glucémico en sucursal.</p>
+                        <a href="#" class="card-link">Saber más <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <!-- Servicio 4 -->
+                    <div class="card service-card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="card-icon" style="color: #EC4899; background: #FCE7F3;">
+                            <i class="fa-solid fa-box-open"></i>
+                        </div>
+                        <h3 class="card-title">Contamos con delivery</h3>
+                        <p class="card-text">Recibe tus medicamentos en la puerta de tu casa con nuestro servicio de entrega rápida.</p>
+                        <a href="#" class="card-link">Saber más <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+             POR QUÉ ELEGIRNOS
+        ========================== -->
+        <section class="why-us section bg-light" id="ventajas">
+            <div class="container container-flex">
+                <div class="why-us-content" data-aos="fade-right">
+                    <h2 class="section-title">¿Por qué elegir <span>FarmaSalud?</span></h2>
+                    <p class="section-description">No somos solo un mostrador. Somos profesionales de la salud comprometidos profundamente con tu bienestar integral.</p>
+                    
+                    <div class="features-list">
+                        <div class="feature-item" data-aos="fade-up" data-aos-delay="100">
+                            <div class="feature-icon">
+                                <i class="fa-solid fa-user-doctor"></i>
+                            </div>
+                            <div class="feature-info">
+                                <h4>Farmacéuticos Expertos</h4>
+                                <p>Asesoría personalizada y responsable para cada paciente.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-item" data-aos="fade-up" data-aos-delay="200">
+                            <div class="feature-icon">
+                                <i class="fa-solid fa-clock"></i>
+                            </div>
+                            <div class="feature-info">
+                                <h4>Atención 24/7</h4>
+                                <p>Las emergencias no tienen horario, nosotros tampoco.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-item" data-aos="fade-up" data-aos-delay="300">
+                            <div class="feature-icon">
+                                <i class="fa-solid fa-tags"></i>
+                            </div>
+                            <div class="feature-info">
+                                <h4>Precios Competitivos</h4>
+                                <p>Cuidamos tu salud y también tu economía con descuentos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="why-us-images" data-aos="zoom-in-left" data-aos-duration="1000">
+                    <div class="img-box img-1">
+                        <img src="https://images.unsplash.com/photo-1576602976047-174e57a47881?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Interior Farmacia">
+                    </div>
+                    <div class="img-box img-2">
+                        <img src="https://images.unsplash.com/photo-1631549916768-4119b2e5f926?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Asesoría Farmacéutica">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+             TESTIMONIOS (SWIPER)
+        ========================== -->
+        <section class="testimonials section" id="testimonios">
+            <div class="container">
+                <div class="section-header text-center" data-aos="fade-up">
+                    <h2 class="section-title">Lo que dicen <span>Nuestros Pacientes</span></h2>
+                    <p class="section-description">La confianza de nuestra comunidad es nuestro mayor logro y respaldo.</p>
+                </div>
+                
+                <!-- Swiper -->
+                <div class="swiper testimonials-slider" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="swiper-wrapper">
+                        <!-- Testimonio 1 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="quote-icon"><i class="fa-solid fa-quote-right"></i></div>
+                                <p class="testimonial-text">"Excelente servicio. Necesitaba un medicamento urgente de madrugada y el delivery llegó en menos de 30 minutos. Los recomiendo totalmente."</p>
+                                <div class="client-info">
+                                    <img src="https://i.pravatar.cc/100?img=5" alt="Cliente" class="client-img">
+                                    <div>
+                                        <h4 class="client-name">María González</h4>
+                                        <div class="stars">
+                                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Testimonio 2 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="quote-icon"><i class="fa-solid fa-quote-right"></i></div>
+                                <p class="testimonial-text">"La atención de los farmacéuticos es increíble. Se toman el tiempo de explicarte cómo tomar la medicación y siempre tienen actitud positiva."</p>
+                                <div class="client-info">
+                                    <img src="https://i.pravatar.cc/100?img=8" alt="Cliente" class="client-img">
+                                    <div>
+                                        <h4 class="client-name">Carlos Rodríguez</h4>
+                                        <div class="stars">
+                                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonio 3 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="quote-icon"><i class="fa-solid fa-quote-right"></i></div>
+                                <p class="testimonial-text">"Tienen precios muy buenos en comparación con otras cadenas. Además, la tienda siempre está impecable y huele muy bien a limpio."</p>
+                                <div class="client-info">
+                                    <img src="https://i.pravatar.cc/100?img=9" alt="Cliente" class="client-img">
+                                    <div>
+                                        <h4 class="client-name">Ana Martínez</h4>
+                                        <div class="stars">
+                                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Paginación -->
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+             CTA BANNER
+        ========================== -->
+        <section class="cta-banner" data-aos="zoom-in">
+            <div class="container text-center">
+                <h2>¿Necesitas un medicamento urgente?</h2>
+                <p>Envíanos tu receta médica y nosotros nos encargamos del resto.</p>
+                <a href="https://wa.me/1234567890" target="_blank" class="btn btn-primary btn-large has-icon btn-glow">
+                    <i class="fa-brands fa-whatsapp"></i> Contactar Ahora
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+    <footer class="footer" id="contacto">
+        <div class="container footer-grid">
+            <!-- Info Empresa -->
+            <div class="footer-widget brand-info">
+                <a href="#" class="logo footer-logo">
+                    <i class="fa-solid fa-briefcase-medical brand-icon"></i>
+                    <span>Farma<strong>Salud</strong></span>
+                </a>
+                <p class="footer-text">Tu salud es nuestro compromiso. Brindamos medicamentos de calidad, excelente servicio y atención cálida a nuestra comunidad local.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-link" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <!-- Enlaces Rápidos -->
+            <div class="footer-widget">
+                <h4 class="widget-title">Enlaces Rápidos</h4>
+                <ul class="widget-list">
+                    <li><a href="#hero">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#ventajas">Sobre Nosotros</a></li>
+                    <li><a href="#">Promociones Especiales</a></li>
+                    <li><a href="#">Términos y Condiciones</a></li>
+                </ul>
+            </div>
+            
+            <!-- Contacto & Horarios -->
+            <div class="footer-widget">
+                <h4 class="widget-title">Contacto</h4>
+                <ul class="contact-info">
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Av. Principal 1234, Barrio Central, Ciudad, CP 1000.</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+1 (234) 567-8900</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>contacto@farmasalud.com</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-clock"></i>
+                        <span><strong>Lunes a Domingo:</strong> Abierto 24 horas</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Mapa Embebido -->
+            <div class="footer-widget map-widget">
+                <h4 class="widget-title">Encuéntranos</h4>
+                <div class="map-container">
+                    <!-- Placeholder del Mapa -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1m3!1d3153.067374026362!2d-122.41941558468205!3d37.77492957975903!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c6c8f4459%3A0xb10ed6d9b5050fa5!2sTwitter+HQ!5e0!3m2!1sen!2sus!4v1544673895511" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container flex-between align-center">
+                <p>&copy; 2026 FarmaSalud. Todos los derechos reservados.</p>
+                <p class="developed-by">Diseñado con <i class="fa-solid fa-heart" style="color: #EC4899"></i> para tí</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Librerías Externas -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+    <!-- Script Principal -->
+    <script src="js/main.js"></script>
+</body>
+</html>
